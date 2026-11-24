@@ -1,0 +1,32 @@
+{
+  "name": "envdiff",
+  "version": "1.0.0",
+  "description": "Compare .env files and catch configuration drift before it ships.",
+  "main": "src/index.js",
+  "bin": {
+    "envdiff": "bin/envdiff.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/envdiff.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "dotenv",
+    "env",
+    "environment",
+    "configuration",
+    "cli",
+    "ci",
+    "drift"
+  ],
+  "license": "MIT",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ]
+}
